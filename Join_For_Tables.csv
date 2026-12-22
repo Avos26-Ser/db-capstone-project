@@ -1,0 +1,4 @@
+CustomerID,FullName,OrderID,Cost,MenuName,CourseName,Cuisine
+2,"Claire Dupont",2,220.00,"Italian Tasting",Starter,Italian
+1,"Moussa Diarrassouba",1,195.00,"Mediterranean Feast","Main Course",Mediterranean
+3,"Youssef El Amrani",3,170.00,"Bistro Signature",Dessert,French
